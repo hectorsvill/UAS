@@ -1,4 +1,4 @@
-# Rekon Six
+# Rekon5 Lite 6S
 
 Status: On the bench
 
@@ -203,7 +203,7 @@ Planned filenames:
 Caption I can paste to Instagram or X:
 
 ```text
-Rekon Six
+Rekon5 Lite 6S
 Frame: HGLRC Rekon 5 Lite (206 mm)
 FC/ESC: SpeedyBee F405 AIO 40A
 Motors: iFlight XING 2005 1900KV
@@ -227,6 +227,7 @@ Props: iFlight Nazgul 5030 tri-blade
 - 2026-11-27: Stock firmware was Betaflight 4.5.1 with factory defaults.
 - 2026-11-28: On Betaflight 2026.6.2. Ports: UART3 MSP DisplayPort for the O4 Lite, UART5 GPS, UART6 Crossfire. Receiver bound and modes set. DShot300, bidirectional DShot, PID loop 4 kHz. Blackbox set up for a chirp. Feedforward 0 for that test. ESCs showed Bluejay 0.19. I set up a flash to Bluejay 0.21.0, layout J-H-40, 48 kHz; not confirmed finished. GPS Rescue not set. Failsafe still the default drop.
 - 2026-11-29: GPS `status` shows M10 on UART5 at 57600, configured, mag QMC5883L. GPS tab: Use Galileo on, Set Home Point Once on, Ground Assistance Auto-detect. First 3D fix on USB, later 5 sats. GPS Rescue waits for the next field flight, with 8+ sats and a solid 3D fix.
+- 2026-12-01: Renamed the build from Rekon Six to Rekon5 Lite 6S. First flights today, with a couple of setbacks. I'm seeing jitter in flight and still working it out.
 
 ## Links
 
