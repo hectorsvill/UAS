@@ -6,11 +6,12 @@ Status: On the bench
 
 | Spec | Detail |
 | --- | --- |
-| Status | On the bench. Stack, video, receiver, and GPS are installed. Betaflight setup recorded 2026-11-28. GPS got a 3D fix on 2026-11-29. No maiden yet |
+| Status | On the bench. Stack, video, receiver, and GPS are installed. Betaflight setup recorded 2026-11-28. GPS got a 3D fix on 2026-11-29. First flights on 2026-12-01, with jitter still to fix |
 | Frame | HGLRC Rekon 5 Lite frame kit, 206 mm wheelbase, 5-inch ([Amazon listing](https://www.amazon.com/dp/B0FX3TVQ7N), [official page](https://www.hglrc.com/products/hglrc-rekon-5-llite-frame)). Official specs: flight controller mounts 25.5 × 25.5 mm M2, VTX mounts 20 × 20 / 25.5 × 25.5 mm M2, motor mounts 12 × 12 mm M2, camera width 19 / 20 mm, mounting height 26 mm, 5 mm carbon, frame weight 52 g. The kit includes a canopy, an integrated power board, a battery anti-slip pad, and two battery ties |
 | Motors | iFlight XING 2005 1900KV unibell ×4 ([Pyrodrone listing](https://pyrodrone.com/products/iflight-xing-2005-4-6s-fpv-unibell-motor-1900kv), [official page](https://shop.iflight.com/xing-2005-4-6s-fpv-motor-unibell-pro1381)). 4–6S. Official specs: 21 g with wires, 12 × 12 mm φ2 mm mounting holes, 1.5 mm shaft (4 mm protruding), 12N14P, peak current 19.37 A. Motor mounts match the frame (12 × 12 mm). Props need a 1.5 mm shaft; iFlight lists Nazgul 5030 or any other 1.5 mm shaft prop |
 | FC/ESC | SpeedyBee F405 AIO 40A ([official page](https://www.speedybee.com/speedybee-f405-aio-40a-bluejay-25-5x25-5-3-6s-flight-controller/)). STM32F405, ICM-42688P gyro, DPS310 baro, 3–6S, 40A continuous / 45A burst (10 s), current sensor scale 254 / offset 0, firmware target `SPEEDYBEEF405AIO`. The magnetometer is the GPS compass (QMC5883L), not onboard. Mounting is 25.5 × 25.5 mm with 2 mm holes, which matches the Rekon 5 Lite stack holes. The same official page lists the board size two ways (33.0 × 33.0 × 8 mm in the specs table, 36.5 × 36.5 × 7.0 mm in the fit note). Four full UARTs (UART3, UART4, UART5, UART6, plus SBUS on R2). Regulated outputs are 5V (three pads, 2A total) and 4V5 (1A, shared with 5V). There is no onboard 9V. 8 MB blackbox flash. The official page lists this board as discontinued; I already have it |
 | VTX | DJI O4 Lite, installed, with a spare DJI O4 Pro antenna. Powered from an AIO 5V pad, not from a BEC and not from BAT/VBAT. O4 Lite input is 3.7–13.2 V, so it must not run from 6S. MSP DisplayPort on UART3 (T3/R3) |
+| Camera mount | Axisflying O4 Lite air unit case for the DJI O4 Lite ([official page](https://axisflying.net/products/dji-04-lite-air-unit-kit)). After the 2026-12-01 flights, the yellow press nuts had come out of the case. That may be causing my jitter, so I need to reseat or replace them before the next flight |
 | RX | TBS Crossfire Nano RX ([official page](https://www.team-blacksheep.com/products/prod:crossfire_nano_rx)) via CRSF on UART6 (T6/R6), controlled from a TBS Tango 2. Official specs: 11 × 18 × 11 mm, 0.5 g, 3.3–8.4 V input, CRSF / SBUS / PPM / PWM. Bound, and the receiver tab showed it active |
 | GPS | NewBeeDrone M10Q Micro GPS Module with Compass, model 06AG07 ([official page](https://newbeedrone.com/products/newbeedrone-m10q-micro-gps-module-with-compass)). UART5 (T5/R5) at 5V, JST 0.8 6-pin, TX/RX crossed, SCL/SDA for the compass. Official spec image: ceramic 2 dBi; GPS L1, GLONASS L1, BDS B1, Galileo E1, SBAS L1, QZSS L1; QMC5883; factory baud 115200; 1–10 Hz, default 10 Hz; protocol UBLOX + NMEA + PVT. Official materials disagree on size and weight (text: 17 × 12 × 5 mm, 2.16 g; a product image says 15 × 17 mm and ~2.6 g), so I'll weigh it. Betaflight `status` reports GPS M10 on UART5 at 57600, configured, and MAG QMC5883L. NewBeeDrone does not publish a firmware update for this module |
 | Battery | 6S, capacity TBD, XT30. The frame kit includes a battery anti-slip pad and two battery ties |
@@ -173,6 +174,7 @@ That line is not confirmed in a later dump.
 
 ### Still to do
 
+- Reseat or replace the yellow press nuts in the Axisflying O4 Lite case, then check whether the jitter is gone
 - Confirm Bluejay 0.21.0 on all four ESCs, directions still Normal, then spin each motor with props off
 - `set blackbox_disable_motors = OFF` if I have not already
 - Paste or confirm the Actual rates above, then `diff rates`
@@ -187,7 +189,7 @@ That line is not confirmed in a later dump.
 
 ## Next steps
 
-Remaining setup is listed under Still to do. Status stays On the bench until the maiden.
+Remaining setup is listed under Still to do. Status stays On the bench until the jitter is fixed.
 
 ## Photos
 
@@ -228,6 +230,7 @@ Props: iFlight Nazgul 5030 tri-blade
 - 2026-11-28: On Betaflight 2026.6.2. Ports: UART3 MSP DisplayPort for the O4 Lite, UART5 GPS, UART6 Crossfire. Receiver bound and modes set. DShot300, bidirectional DShot, PID loop 4 kHz. Blackbox set up for a chirp. Feedforward 0 for that test. ESCs showed Bluejay 0.19. I set up a flash to Bluejay 0.21.0, layout J-H-40, 48 kHz; not confirmed finished. GPS Rescue not set. Failsafe still the default drop.
 - 2026-11-29: GPS `status` shows M10 on UART5 at 57600, configured, mag QMC5883L. GPS tab: Use Galileo on, Set Home Point Once on, Ground Assistance Auto-detect. First 3D fix on USB, later 5 sats. GPS Rescue waits for the next field flight, with 8+ sats and a solid 3D fix.
 - 2026-12-01: Renamed the build from Rekon Six to Rekon5 Lite 6S. First flights today, with a couple of setbacks. I'm seeing jitter in flight and still working it out.
+- 2026-12-01: The camera is in an Axisflying O4 Lite air unit case. After flying, I found the yellow press nuts had come out of the case, which may explain the jitter.
 
 ## Links
 
