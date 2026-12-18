@@ -11,7 +11,8 @@ I post on [Instagram @hectorsvill_uas](https://www.instagram.com/hectorsvill_uas
 | Photo | Build | Status | Summary |
 | --- | --- | --- | --- |
 | | [Matrix 1S 3-inch](builds/matrix-1s/README.md) | On the bench | 1S 3-inch toothpick: HappyModel Crux3, BETAFPV Matrix 1S AIO with integrated ExpressLRS, RCINPOWER 1203 11500KV, DJI O4 Air Unit |
-| <img src="builds/hyper-digital/images/hyper-digital-front.jpg" alt="Hyper Digital" width="120"> | [Hyper Digital](builds/hyper-digital/README.md) | In the hangar | Digital Hyper: SoloGood 3-inch frame, Darwin F411 AIO, Bluejay, HPXGRC ELRS, DJI O4 Lite |
+| | [Rekon5 Lite 6S](builds/rekon-six/README.md) | On the bench | 5-inch 6S: HGLRC Rekon 5 Lite, XING 2005 1900KV, SpeedyBee F405 AIO 40A, Crossfire, DJI O4 Lite, NewBeeDrone M10Q GPS |
+| <img src="builds/hyper-digital/images/hyper-digital-front.jpg" alt="Hyper Digital" width="120"> | [Hyper Digital](builds/hyper-digital/README.md) | In the hangar | Digital Hyper: SoloGood 3-inch carbon (DJI O4), DarwinFPV F411 AIO 15A, Bluejay 0.21.0, HPXGRC ELRS, DJI O4 Lite, Tattu 550mAh 3S, Gemfan 3016 |
 | <img src="builds/hyper/images/hyper-front.jpg" alt="Hyper" width="120"> | [Hyper Analog](builds/hyper/README.md) | In the hangar | 3S toothpick, Kabab TP3, Darwin F411 AIO, Bluejay, EP2 ELRS, VT5804 analog |
 | <img src="builds/mark4-7inch/images/F405.webp" alt="Mark4 7-inch" width="120"> | [Mark4 7-inch](builds/mark4-7inch/README.md) | On the bench | 7-inch build on a REA Mark4 frame with 2807 1300KV motors, an F405 flight controller, a 60A 4-in-1 ESC, and GPS |
 | <img src="builds/glide5-deprecated/images/Glide5.png" alt="Glide5" width="120"> | [Glide5](builds/glide5-deprecated/README.md) | Retired | My earlier build, kept for reference with its photo and Betaflight backup |
