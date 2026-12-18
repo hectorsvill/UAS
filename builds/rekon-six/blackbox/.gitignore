@@ -1,0 +1,8 @@
+# Raw blackbox logs include a DeviceUID (MCU unique id) in the header.
+# Keep them on my computer, not in this public repo.
+*.bbl
+*.bfl
+*.bbo
+# Decoded dumps and header CSVs can also carry a DeviceUID, and later
+# logs may include GPS frames if I turn blackbox GPS logging on.
+*.headers.csv
