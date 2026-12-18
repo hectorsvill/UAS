@@ -26,6 +26,8 @@ Mark4 images: [F405.webp](builds/mark4-7inch/images/F405.webp), [gps-1.webp](bui
 ## Gear
 
 - [DJI Goggles 3](gear/dji-goggles-3/README.md) — pairing an O4 Lite and streaming the goggles view to a Mac
+- [TBS Tango 2](gear/tbs-tango-2/README.md) — my Crossfire radio, with a Darwin Vantac ELRS module
+- [RadioMaster TX15 Max](gear/radiomaster-tx15-max/README.md) — EdgeTX radio with internal ExpressLRS, plus a Crossfire module in the external bay
 
 ## 3D printing
 
