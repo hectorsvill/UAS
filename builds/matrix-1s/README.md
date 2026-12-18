@@ -2,12 +2,12 @@
 
 Status: On the bench
 
-1S 3-inch build on an FPVCycle TP3 frame, with RCINPOWER 1203 11500KV motors, a BETAFPV Matrix 1S AIO with integrated ExpressLRS, and a DJI O4 Air Unit.
+1S 3-inch build on a HappyModel Crux3 3in Toothpick Frame, with RCINPOWER 1203 11500KV motors, a BETAFPV Matrix 1S AIO with integrated ExpressLRS, and a DJI O4 Air Unit.
 
 | Spec | Detail |
 | --- | --- |
 | Status | On the bench. Build doc started 2026-12-11; parts chosen |
-| Frame | FPVCycle TP3 |
+| Frame | HappyModel Crux3 3in Toothpick Frame |
 | Motors | RCINPOWER 1203 11500KV |
 | FC/ESC | BETAFPV Matrix 1S AIO |
 | VTX | DJI O4 Air Unit |
@@ -101,7 +101,7 @@ Caption I can paste to Instagram or X:
 
 ```text
 Matrix 1S 3-inch
-Frame: FPVCycle TP3
+Frame: HappyModel Crux3 3in Toothpick Frame
 FC/ESC: BETAFPV Matrix 1S AIO
 Motors: RCINPOWER 1203 11500KV
 RX: ExpressLRS (integrated in Matrix 1S AIO)
@@ -115,6 +115,7 @@ Props: TBD
 ## Build log
 
 - 2026-12-11: Build doc started, parts chosen.
+- 2026-12-17: Frame corrected to the HappyModel Crux3 3in Toothpick Frame (was listed as FPVCycle TP3).
 
 ## Links
 
